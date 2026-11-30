@@ -12,7 +12,7 @@ My interests lie at the intersection of quantitative finance, software engineeri
 
 ### Quantitative Finance & FinTech
 
-- **[Personal Asset Dashboard](https://github.com/HLin34/Personal_Asset_Dashboard_Demo)** — A multi-currency portfolio management application featuring asset valuation, transaction management, TWR/XIRR performance analytics, market data integration, automated testing, and secure PostgreSQL data architecture.
+- **[Personal Asset Dashboard](https://github.com/HLin34/Personal_Asset_Dashboard_Demo)** — An interactive multi-currency portfolio dashboard featuring TWR, performance attribution, exposure analysis, drawdown analysis, transaction filtering, and data quality monitoring. Includes a standalone demo using synthetic financial data and automated tests.
 
 ### Data Engineering & Automation
 
