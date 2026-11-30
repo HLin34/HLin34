@@ -35,10 +35,11 @@ My interests lie at the intersection of quantitative finance, software engineeri
 ## Technical Skills
 
 - **Programming:** Python, C++, C, SQL, R, Java, MATLAB
-- **Quantitative Finance:** Portfolio Analytics, Derivatives, Financial Risk, Optimization
+- **Quantitative Finance:** Portfolio Analytics, Performance Attribution, Derivatives, Risk Modeling, Optimization
 - **Data Engineering:** pandas, NumPy, Playwright, Web Scraping, REST APIs, Entity Resolution
 - **Application Development:** Streamlit, Supabase, PostgreSQL, OpenCV
 - **Software Engineering:** Git, GitHub Actions, Linux, CMake, Automated Testing
+- **Application Security:** Argon2id, AES-GCM, Authenticated Encryption, Secure Data Storage
 
 ## Professional Experience
 
