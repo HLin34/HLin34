@@ -24,6 +24,7 @@ My interests lie at the intersection of quantitative finance, software engineeri
 
 - **[Socket Programming — C++17 TCP Server](https://github.com/HLin34/Socket_programming)** — A TCP client-server application featuring reliable message framing, RAII resource management, bounded concurrency, structured logging, automated integration tests, CI, and reproducible performance benchmarks.
 - **[NachOS 4.0 — Operating Systems](https://github.com/HLin34/NachOS-4.0)** — Operating systems coursework and subsequent maintenance covering system calls, paged memory, CPU scheduling, multiprogramming, and thread synchronization, with regression tests and technical documentation.
+- **[Personal Password Vault](https://github.com/HLin34/Personal_Password_Vault)** — A local Python password management application featuring Argon2id key derivation, AES-256-GCM authenticated encryption, CLI and desktop interfaces, password generation, encrypted backup and recovery, and automated security tests.
 - **[Data Structures & Algorithms](https://github.com/HLin34/Data_Structure)** — C++ implementations of linked lists, trees, heaps, graph algorithms, shortest paths, sorting, and other fundamental data structures.
 
 ### Computer Vision & AI
