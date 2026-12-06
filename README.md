@@ -2,9 +2,9 @@
 
 I'm **Hung-Chang (Henry) Lin**, an M.S. student in **Computational Finance & Risk Management (CFRM)** at the **University of Washington**, with an undergraduate background in **Quantitative Finance and Computer Science** from National Tsing Hua University.
 
-My interests lie at the intersection of quantitative finance, software engineering, and data-driven decision-making. I enjoy developing financial applications, building automated data pipelines, and exploring efficient computing systems.
+My interests lie at the intersection of quantitative finance, systematic trading, and software engineering. I enjoy conducting quantitative research, backtesting trading strategies, developing financial applications, and building automated data pipelines.
 
-**Research & Career Interests:** Quantitative Trading · Derivatives Pricing · Financial Risk Modeling · Trading Systems · Financial Technology
+**Research & Career Interests:** Quantitative Research · Systematic Trading · Derivatives Pricing · Financial Risk Modeling · Trading Systems · Financial Technology
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hung-chang-lin/)
 
@@ -12,6 +12,7 @@ My interests lie at the intersection of quantitative finance, software engineeri
 
 ### Quantitative Finance & FinTech
 
+- **[Bitcoin Drawdown Lab](https://github.com/HLin34/Bitcoin_Drawdown_Lab)** — A quantitative research project exploring Bitcoin drawdowns, systematic trading strategies, parameter optimization, walk-forward validation, portfolio stress testing, and cross-asset macroeconomic correlations. Evaluates strategies against benchmarks while accounting for transaction costs and slippage.
 - **[Personal Asset Dashboard](https://github.com/HLin34/Personal_Asset_Dashboard_Demo)** — An interactive multi-currency portfolio dashboard featuring TWR, performance attribution, exposure analysis, drawdown analysis, transaction filtering, and data quality monitoring. Includes a standalone demo using synthetic financial data and automated tests.
 
 ### Data Engineering & Automation
@@ -35,7 +36,8 @@ My interests lie at the intersection of quantitative finance, software engineeri
 ## Technical Skills
 
 - **Programming:** Python, C++, C, SQL, R, Java, MATLAB
-- **Quantitative Finance:** Portfolio Analytics, Performance Attribution, Derivatives, Risk Modeling, Optimization
+- **Quantitative Finance:** Derivatives, Portfolio Analytics, Performance Attribution, Risk Modeling, Optimization
+- **Quantitative Research:** Strategy Backtesting, Walk-Forward Validation, Time Series Analysis, Stress Testing, Statistical Analysis
 - **Data Engineering:** pandas, NumPy, Playwright, Web Scraping, REST APIs, Entity Resolution
 - **Application Development:** Streamlit, Supabase, PostgreSQL, OpenCV
 - **Software Engineering:** Git, GitHub Actions, Linux, CMake, Automated Testing
